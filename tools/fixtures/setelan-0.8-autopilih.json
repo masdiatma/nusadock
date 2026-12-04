@@ -1,0 +1,64 @@
+{
+  "mode": "tombol",
+  "fab": null,
+  "fabUkuran": 56,
+  "posisi": "bawah",
+  "tema": "gelap",
+  "opacity": 0.86,
+  "ukuranIkon": 30,
+  "kota": "Jakarta",
+  "kotaShalat": "",
+  "shalatId": "58a2fc6ed39fd083f55d4182bf88826d",
+  "shalatNama": "KOTA JAKARTA",
+  "shalatUntuk": "Jakarta",
+  "tiker": {
+    "kecepatan": 1,
+    "dzikir": true,
+    "shalat": true
+  },
+  "lat": -6.21462,
+  "lon": 106.84513,
+  "autostart": false,
+  "taskbarAutoHide": false,
+  "taskbarSembunyiTotal": false,
+  "autoSembunyi": false,
+  "selaluDiAtas": true,
+  "widgets": {
+    "aplikasi": true,
+    "jam": true,
+    "cuaca": true,
+    "sistem": true,
+    "baterai": true,
+    "agenda": true,
+    "tugas": true,
+    "folder": true,
+    "ai": true,
+    "pomodoro": true,
+    "musik": true,
+    "tiker": true
+  },
+  "aplikasi": [
+    {
+      "name": "byobu",
+      "path": "/usr/share/applications/byobu.desktop"
+    },
+    {
+      "name": "display-im6.q16",
+      "path": "/usr/share/applications/display-im6.q16.desktop"
+    },
+    {
+      "name": "htop",
+      "path": "/usr/share/applications/htop.desktop"
+    },
+    {
+      "name": "info",
+      "path": "/usr/share/applications/info.desktop"
+    },
+    {
+      "name": "io.snapcraft.SessionAgent",
+      "path": "/usr/share/applications/io.snapcraft.SessionAgent.desktop"
+    }
+  ],
+  "versiSkema": 5,
+  "kotaTerverifikasi": "Jakarta"
+}

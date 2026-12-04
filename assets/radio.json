@@ -1,0 +1,15 @@
+{
+  "catatan": "Stasiun diambil dari Radio Garden (radio.garden). URL stream sudah diuji 28-Nov-2026 (HTTP 200, audio/mpeg). Kalau satu stasiun mati, pakai pencarian Radio Garden di panel Musik.",
+  "diperbarui": "2026-11-28",
+  "stasiun": [
+    { "id": "bGQwCVH8", "nama": "Radio Rodja 756 AM", "kota": "Bogor", "kelompok": "sunnah", "url": "https://radioislamindonesia.com/rodja.mp3" },
+    { "id": "KpmIm5sn", "nama": "Rodja Bandung 104.3 FM", "kota": "Bandung", "kelompok": "sunnah", "url": "https://radioislamindonesia.com/rodja-bandung.mp3" },
+    { "id": "MeI6TET8", "nama": "Rodja Majalengka 93.1 FM", "kota": "Majalengka", "kelompok": "sunnah", "url": "https://radioislamindonesia.com/rodja-majalengka.mp3" },
+    { "id": "4Y5wDk9T", "nama": "Tarbiyah Sunnah 1476 AM", "kota": "Bandung", "kelompok": "sunnah", "url": "https://radioislamindonesia.com/tarbiyah.mp3" },
+    { "id": "TDGlz0wP", "nama": "Radio Muslim 1467 AM", "kota": "Yogyakarta", "kelompok": "sunnah", "url": "https://streaming.radiomuslim.com/;stream/1" },
+    { "id": "A3hZC2r7", "nama": "Suara Muslim 93.8 FM", "kota": "Surabaya", "kelompok": "sunnah", "url": "https://pu.klikhost.com/proxy/suaramuslim/stream" },
+    { "id": "ouqhFT46", "nama": "Rodja Kendari 95.1 FM", "kota": "Kendari", "kelompok": "sunnah", "url": "https://cast5.asurahosting.com/proxy/dikman/stream" },
+    { "id": "GQxvGBNK", "nama": "Quran FM 98.2", "kota": "Kairo, Mesir", "kelompok": "quran", "url": "https://stream.radiojar.com/8s5u5tpdtwzuv" },
+    { "id": "p88Trjrc", "nama": "Dubai Holy Quran 91.4 FM", "kota": "Dubai", "kelompok": "quran", "url": "https://uk5.internet-radio.com/proxy/dubaiholyquran?mp=/stream" }
+  ]
+}

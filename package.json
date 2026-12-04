@@ -1,0 +1,28 @@
+{
+  "name": "nusadock",
+  "productName": "NusaDock",
+  "version": "0.9.2",
+  "description": "Dock pintar untuk Windows: peluncur aplikasi, jam, cuaca, agenda, tugas, pomodoro, radio, jadwal shalat, dan widget lain langsung di layar.",
+  "main": "main.js",
+  "author": "AZZAM Indonesia Digital",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-packager . NusaDock --platform=win32 --arch=x64 --out=dist --overwrite --asar --icon=assets/icon.ico --win32metadata.ProductName=NusaDock --win32metadata.CompanyName=AZZAM",
+    "test": "node tools/cek-widget.mjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.4.4",
+    "electron": "^33.4.11"
+  },
+  "keywords": [
+    "electron",
+    "windows",
+    "dock",
+    "launcher",
+    "widget",
+    "desktop",
+    "taskbar",
+    "indonesia"
+  ]
+}

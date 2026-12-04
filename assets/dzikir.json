@@ -1,0 +1,15 @@
+{
+  "catatan": "Dzikir ringkas yang masyhur. Rujukan ditulis apa adanya (Al-Qur'an: surah & ayat; hadits: kitab, tanpa nomor). Teks Arab tidak ditampilkan karena running text lebih terbaca dalam transliterasi.",
+  "diperbarui": "2026-11-28",
+  "daftar": [
+    { "teks": "Subhanallah (33x)", "arti": "Maha suci Allah", "sumber": "HR. Muslim — dzikir setelah shalat" },
+    { "teks": "Alhamdulillah (33x)", "arti": "Segala puji bagi Allah", "sumber": "HR. Muslim — dzikir setelah shalat" },
+    { "teks": "Allahu Akbar (33x)", "arti": "Allah Maha besar", "sumber": "HR. Muslim — dzikir setelah shalat" },
+    { "teks": "Laa ilaaha illallah wahdahu laa syariika lah, lahul mulku wa lahul hamdu wa huwa 'alaa kulli syai-in qadiir", "arti": "Tiada tuhan selain Allah, Yang Maha Esa, tiada sekutu bagi-Nya; milik-Nya kerajaan dan pujian, dan Dia Maha kuasa atas segala sesuatu", "sumber": "HR. Bukhari & Muslim — dzikir setelah shalat" },
+    { "teks": "Astaghfirullah wa atuubu ilaih", "arti": "Aku memohon ampun kepada Allah dan bertaubat kepada-Nya", "sumber": "HR. Bukhari — dzikir setelah shalat" },
+    { "teks": "Allahumma shalli wa sallim 'alaa nabiyyinaa Muhammad", "arti": "Ya Allah, limpahkan shalawat dan salam kepada Nabi kami Muhammad", "sumber": "QS. Al-Ahzab: 56" },
+    { "teks": "Laa hawla wa laa quwwata illaa billaah", "arti": "Tiada daya dan kekuatan kecuali dengan pertolongan Allah", "sumber": "HR. Bukhari — kalimat simpanan surga" },
+    { "teks": "Hasbunallaahu wa ni'mal wakiil", "arti": "Cukuplah Allah bagi kami, dan Dia sebaik-baik pelindung", "sumber": "QS. Ali Imran: 173" },
+    { "teks": "Allahumma inni as-alukal jannah, wa a'uudzu bika minan naar", "arti": "Ya Allah, aku memohon surga-Mu dan berlindung kepada-Mu dari neraka", "sumber": "HR. Abu Dawud — doa yang diamalkan Nabi" }
+  ]
+}

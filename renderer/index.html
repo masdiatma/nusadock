@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'; media-src 'self' file: https: http: blob:" />
+<title>NusaDock</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="root" class="bawah">
+    <button id="fab" class="fab" title="NusaDock — klik untuk buka · tahan lalu geser untuk memindahkan">
+      <img src="../assets/icon.png" alt="NusaDock" draggable="false" />
+    </button>
+    <div id="panel" class="panel" hidden>
+      <div class="panel-kepala">
+        <div class="panel-judul" id="panel-judul">Panel</div>
+        <button class="tombol-x" id="tutup-panel" title="Tutup (Esc)">✕</button>
+      </div>
+      <div class="panel-isi" id="panel-isi"></div>
+    </div>
+
+    <div class="tiker" id="tiker" hidden>
+      <span class="tiker-chip" id="tiker-chip">Jadwal —</span>
+      <button class="tiker-jendela" id="tiker-jendela" title="Running text dzikir &amp; jadwal shalat — klik untuk mengatur">
+        <span class="tiker-jalan" id="tiker-jalan"><span id="tiker-isi"></span><span id="tiker-salin"></span></span>
+      </button>
+    </div>
+
+    <div id="dock" class="dock">
+      <button class="ubin ubin-menu" id="btn-semua" title="Semua aplikasi">
+        <span class="grid-ikon"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      </button>
+      <div class="pintasan" id="pintasan"></div>
+      <div class="pemisah"></div>
+
+      <button class="widget widget-cuaca" id="w-cuaca" title="Cuaca">
+        <span class="w-ikon" id="cuaca-ikon">⛅</span>
+        <span class="w-teks">
+          <b id="cuaca-suhu">—°</b>
+          <small id="cuaca-kota">memuat…</small>
+        </span>
+      </button>
+
+      <button class="widget widget-sistem" id="w-sistem" title="CPU & RAM">
+        <span class="bar"><i id="bar-cpu"></i></span>
+        <span class="bar"><i id="bar-ram"></i></span>
+        <small id="sistem-label">CPU —</small>
+      </button>
+
+      <button class="widget widget-baterai" id="w-baterai" title="Baterai">
+        <svg viewBox="0 0 34 16" class="baterai-svg" aria-hidden="true">
+          <rect x="1" y="1" width="28" height="14" rx="4" class="bt-kosong"></rect>
+          <rect x="2.6" y="2.6" width="24.8" height="10.8" rx="2.6" class="bt-isi" id="bt-isi"></rect>
+          <rect x="30.5" y="5" width="2.5" height="6" rx="1" class="bt-kosong"></rect>
+        </svg>
+        <small id="baterai-label">—</small>
+      </button>
+
+      <button class="widget widget-agenda" id="w-agenda" title="Agenda hari ini">
+        <span class="w-ikon" id="agenda-ikon">🗓️</span>
+        <span class="w-teks">
+          <b id="agenda-judul">Kosong</b>
+          <small id="agenda-waktu">Tidak ada agenda</small>
+        </span>
+      </button>
+
+      <button class="widget widget-tugas" id="w-tugas" title="Tugas">
+        <span class="w-ikon">✅</span>
+        <span class="w-teks">
+          <b id="tugas-sisa">0</b>
+          <small>tugas</small>
+        </span>
+      </button>
+
+      <button class="widget widget-murajaah" id="w-murajaah" title="Murajaah Al-Qur'an — hafalan, audio, progres">
+        <span class="w-ikon" id="murajaah-ikon">📖</span>
+        <span class="w-teks">
+          <b id="murajaah-surah">Murajaah</b>
+          <small id="murajaah-ket">belum dipilih</small>
+        </span>
+      </button>
+
+      <button class="widget widget-ai" id="w-ai" title="Kuota AI — klik untuk mengatur">
+        <span class="ai-ring" id="ai-ring"><b id="ai-pct">–</b></span>
+        <span class="w-teks">
+          <b id="ai-nama">Kuota AI</b>
+          <small id="ai-ket">belum diatur</small>
+        </span>
+      </button>
+
+      <button class="widget widget-pomo" id="w-pomo" title="Pomodoro — klik untuk mulai">
+        <span class="w-ikon" id="pomo-ikon">🍅</span>
+        <span class="w-teks">
+          <b id="pomo-sisa">25:00</b>
+          <small id="pomo-mode">Fokus</small>
+        </span>
+      </button>
+
+      <div class="widget widget-musik" id="w-musik" title="Musik — radio sunnah &amp; pemutar berkas">
+        <button class="musik-buka" id="btn-musik-buka" title="Buka pemutar musik">
+          <span class="w-ikon" id="musik-ikon">🎵</span>
+          <span class="w-teks">
+            <b id="musik-judul">Musik</b>
+            <small id="musik-ket">ketuk untuk memutar</small>
+          </span>
+        </button>
+        <button class="musik-jeda" id="btn-musik-jeda" title="Putar / jeda">▶</button>
+      </div>
+
+      <div class="widget widget-folder" id="w-folder" title="Berkas cepat">
+        <button class="folder-btn" data-folder="unduhan" title="Unduhan">📥</button>
+        <button class="folder-btn" data-folder="dokumen" title="Dokumen">📁</button>
+        <button class="folder-btn" data-folder="sampah" title="Recycle Bin">🗑️</button>
+      </div>
+
+      <div class="pemisah"></div>
+
+      <button class="jam" id="jam" title="Kalender">
+        <b id="jam-teks">--:--</b>
+        <small id="jam-tanggal">—</small>
+      </button>
+
+      <button class="ubin ubin-setelan" id="btn-setelan" title="Pengaturan">⚙️</button>
+      <button class="ubin ubin-fab" id="btn-ke-fab" title="Kecilkan jadi tombol melayang">▫</button>
+    </div>
+  </div>
+
+  <audio id="pemutar" preload="none"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
